@@ -14,9 +14,13 @@ Portal com os guias de platina de **Dark Souls Remastered**, **Dark Souls II: Sc
 - **Exportar e importar JSON** por jogo, para backup ou troca de navegador.
 - **Busca**, **imprimir / PDF** e layout **responsivo** para celular.
 
+## Auditoria (novembro/2026)
+
+Os três guias foram conferidos contra as listas de troféus e fontes comunitárias. O resultado, as correções e as fontes estão em `Relatorio_Auditoria.md`. O guia do DS3 foi refeito no mesmo layout do DS1 e DS2 (o progresso antigo do DS3 não migra).
+
 ## Como usar
 
-1. Baixe o arquivo `index.html` (ou `Portal_Dark_Souls_Platina.html`).
+1. Abra o arquivo `index.html` (cópia idêntica de `Portal_Dark_Souls_Platina.html`).
 2. Abra no navegador.
 
 Para publicar online, ative o **GitHub Pages** em *Settings → Pages* e use o arquivo como `index.html`.
