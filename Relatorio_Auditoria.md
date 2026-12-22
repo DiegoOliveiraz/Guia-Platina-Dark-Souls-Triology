@@ -65,3 +65,24 @@ Nenhum item do guia está mais marcado como "pendente de verificação". O que f
 - DS2: Fextralife (troféus), wiki.gg Spells e Gestures, Fextralife (Old Souls).
 - DS3: Game Checklists (troféus, finais, missables, anéis), Fextralife (troféus, gestos), TrueAchievements (34 feitiçarias), datamine Archipelago (magias, anéis NG+/NG++, shards), Gamerguides e giga.de.
 - Não acessadas (bloqueio): PlayStationTrophies, Steam, PSN Tracker (parcial).
+
+## 10. Reauditoria de dezembro/2026 — DS2 e DS3 no mínimo de runs
+
+Data: 22/12/2026. Pedido: conferir se os checklists do DS2 e do DS3 (versões de PS4 jogadas no PS5) estão 100% corretos para platinar no mínimo de runs possível, e dar cara nova ao portal no padrão do guia de platina de Phantom Blade Zero. O DS1 já estava platinado pelo autor e só recebeu o visual novo, sem mexer no conteúdo. Relatórios completos: `Auditoria_DS2.md` e `Auditoria_DS3.md`.
+
+### Veredito
+As listas estavam certas nome a nome nos dois jogos (DS2: 38 troféus, magias 31/28/24/23 com DLC do Scholar, 20 gestos, 9 pactos; DS3: 43 troféus, magias 34/27/35, 107 anéis 70/21/16, 33 gestos, 15 infusões, 8 pactos). O problema era a rota: itens impossíveis na ordem escrita e passos obrigatórios faltando, com risco real de run extra. Foram aplicadas 22 correções no DS2 e 18 no DS3, todas com texto pronto dos relatórios.
+
+### Correções mais graves aplicadas
+- DS2: quest do Navlaan com os 4 pedidos sem matar ninguém (e conclusão só após mapa completo + Aged Feather); Curious Map com as 8 chamas (a 8ª é Throne Watcher/Defender no Scholar); aviso de não falar com Lucatiel em Aldia's Keep antes das 3 vitórias; nova fase 11 com Giant Lord, Throne, Nashandra, Aldia e limpeza pós-créditos; Lost Sinner e invocação da Lucatiel na rota; Souls of a Giant listadas antes do Vendrick; Token of Fidelity/Spite e Petrified Egg nos lugares e tempos reais; chaves das 3 DLCs; farm offline de Sunlight Medals e Mad Warrior; atalho do Shrine of Winter com 3.000.000 de almas no NG++.
+- DS3: Mound-makers antes de o Greatwood quebrar o chão; Orbeck com 10 de Inteligência e pergaminho antes dos Vigilantes; Aldrich inserido na rota; McDonnell/Yorshka depois de Pontiff; Sirris termina após Aldrich e equipar Rosaria's Fingers também quebra a linha dela; Proper Bow com a invasão prévia da Heysel; linha do Leonhard completa (Obscuring Ring com 10 Pale Tongues, Bountiful Sunlight); conflito Stray Demon distribuído (NG Havel's Ring, NG+ Boulder Heave); Siegward libertado antes de Yhorm; tabela de farming offline de pactos; locais de pergaminhos/tomos (sombrios só para Karla), coals e aviso de não trocar Undead Bone Shard com o corvo; Yuria invocada é opcional, não requisito.
+
+### Planos de runs mínimas confirmados
+- DS2: **2,5 runs** — NG completo com todos os perdíveis, NG+ completo pelas 4 almas antigas e término do jogo, NG++ só até o Wellager no Castelo de Drangleic (Bonfire Ascetic não libera o estoque dele).
+- DS3: **exatamente 3 runs** — NG Usurpação + Sirris completa + Havel's Ring; NG+ The End of Fire + Proper Bow + Boulder Heave + 21 anéis; NG++ To Link the First Flame + 16 anéis. Nada força uma 4ª run com as correções.
+
+### Portal
+- Cara nova no padrão Phantom Blade: hero com arte oficial de cada jogo (embutida no arquivo, continua offline e em arquivo único), estatísticas (troféus, mínimo de runs, % do checklist, perdíveis pendentes), abas com progresso e guias internos harmonizados.
+- Perdíveis deixaram de ser detectados por palavra-chave: agora é lista explícita por jogo (DS1 32 itens, DS2 30, DS3 43).
+- Progresso preservado: nenhum ID de checkbox foi removido ou deslocado; textos foram corrigidos no lugar e itens novos entraram no fim das fases/listas (DS2 295 → 303 itens; DS3 394 → 404). Exportar/importar JSON e chaves de `localStorage` inalterados.
+- Testes: sintaxe JS, renderização dos três guias (335/303/404 itens, IDs únicos), troca de abas e hero, contagem de perdíveis com a lista nova e conferência de que o guia do DS1 embutido ficou byte a byte igual. A validação visual final é do autor no aparelho dele.
