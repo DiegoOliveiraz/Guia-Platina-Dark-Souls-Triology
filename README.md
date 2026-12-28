@@ -16,6 +16,8 @@ Portal com os guias de platina de **Dark Souls Remastered**, **Dark Souls II: Sc
 - **Progresso salvo no navegador** (`localStorage`), separado por jogo. As correções de dezembro/2026 preservaram os IDs existentes: quem já tinha progresso marcado não perde nada (itens novos entram no fim das fases).
 - **Exportar e importar JSON** por jogo, para backup ou troca de navegador.
 - **Busca**, **imprimir / PDF** e layout **responsivo** para celular.
+- **Aba Top 5 armas** em cada jogo: armas top tier de PvE para a jornada da platina (onde pega, build e por que é top), classe inicial recomendada, presente e o veredito sobre começar de Deprived (o pelado). É lista informativa, sem checkbox, então não mexe no progresso.
+- **Ícone do site:** fogueira com espada fincada nas cinzas, em SVG embutido.
 
 ## Auditorias
 
