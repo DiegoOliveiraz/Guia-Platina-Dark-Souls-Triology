@@ -17,6 +17,7 @@ Portal com os guias de platina de **Dark Souls Remastered**, **Dark Souls II: Sc
 - **Exportar e importar JSON** por jogo, para backup ou troca de navegador.
 - **Busca**, **imprimir / PDF** e layout **responsivo** para celular.
 - **Aba Top 10 armas** em cada jogo: armas top tier de PvE no teto de dano, com a build pronta (onde pega, build e por que é top), classe inicial recomendada, presente e o veredito sobre começar de Deprived (o pelado). É lista informativa, sem checkbox, então não mexe no progresso.
+- **Tudo em português:** lugares, chefes, itens, armas, magias, anéis, pactos, gestos e troféus com os nomes oficiais da localização PT-BR dos jogos (dezembro/2026), para acompanhar jogando em português.
 - **Ícone do site:** fogueira com espada fincada nas cinzas, em SVG embutido.
 
 ## Auditorias
